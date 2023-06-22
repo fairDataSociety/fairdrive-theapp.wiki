@@ -13,6 +13,8 @@
 <img width="871" alt="Screenshot 2023-06-10 at 11 45 40" src="https://github.com/fairDataSociety/fairdrive-theapp/assets/1595061/4c88f1b4-0c1a-4ced-832e-f21c89d129a8">
 
 9. Before creating an invite, navigate to https://bbapi.fairdatasociety.org/v1/invite/inviter/YOUR_ETH_ADDRESS. In this URL, replace 'YOUR_ETH_ADDRESS' not with the Ethereum address from your Metamask, but with the address provided in the profile section (top right) of FD. This is because the wallet-controller creates using your Metamask account and may not match it exactly. Upon entering this URL, you should receive a response similar to `{"status":"error","message":"Inviter does not exist with address: YOUR_ETH_ADDRESS"}`.
+<img width="539" alt="Screenshot 2023-06-22 at 13 17 23" src="https://github.com/fairDataSociety/fairdrive-theapp/assets/1595061/22b8f1e0-08db-483d-a444-5dd1dd981cdd">
+
 10. After creating an invite with the checkbox marked, visit the URL `https://bbapi.fairdatasociety.org/v1/invite/inviter/YOUR_ETH_ADDRESS` again. This time, the response should be `{"status":"ok","data":{"invites":1,"accounts":0}}`. The number "1" next to "invites" indicates that the invite address is successfully stored. With every additional invite you create, this number should increase accordingly. If the checkbox was not marked during invite creation, this number should remain unchanged.
 <img width="596" alt="Screenshot 2023-06-22 at 12 20 36" src="https://github.com/fairDataSociety/fairdrive-theapp/assets/1595061/8e34fa7e-9b94-40d7-8977-b7e7d3e4f3a1">
 
