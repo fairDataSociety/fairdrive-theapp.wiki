@@ -1,6 +1,6 @@
 # Steps for testing Invites system
 
-1. Open in "browser A" `https://app.fairdrive.dev.fairdatasociety.org/`.
+1. Open in "browser A" [https://app.fairdrive.dev.fairdatasociety.org/](https://app.fairdrive.dev.fairdatasociety.org/).
 2. Login with Metamask. No matter the network you're on, logging in with one account across different networks should function identically.
 * 1. Try logging in when you have a network in your Metamask other than Sepolia.
 * 2. Try logging in when you have Sepolia network in your Metamask.
